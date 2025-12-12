@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!--LOGIN-->
+    <div id="loginScreen" class="login-screen">
+        <h2>Bienvenido</h2>
+        <input type="text" id="nombreLogin" placeholder="Ingresa tu nombre">
+        <button id="btnEntrar">Entrar</button>
+        <p id="loginMsg"></p>
+    </div>
+
+    <div id="tiendaContent" style="display:none;">
+
+        <header class="site-header">
+            <h1 class="brand">Tienda Demo</h1>
+
+            <nav class="top-nav">
+                <button class="nav-btn" data-filter="all">Todo</button>
+                <button class="nav-btn" data-filter="electronica">Electrónica</button>
+                <button class="nav-btn" data-filter="ropa">Ropa</button>
+                <button class="nav-btn" data-filter="cosmeticos">Cosmeticos</button>
+                <button class="nav-btn" data-filter="hogar">Hogar</button>
+                <button class="nav-btn" data-filter="deportes">Deportes</button>
+                <button class="nav-btn" data-filter="jugetes">Jugetes</button>
+            </nav>
+
+            <div class="actions">
+                <input 
+                    type="search"
+                    id="search"
+                    placeholder="Buscar productos…"
+                />
+
+                <button id="cartToggle" class="cart-button">
+                    Carrito (<span id="cartCount">0</span>)
+                </button>
+            </div>
+        </header>
+
+        <main class="container">
+            <section id="products" class="grid"></section> <!-- Aquí se muestran los productos -->
+        </main>
+
+        <aside id="cartPanel" class="cart-panel">
+            <div class="cart-header">
+                <h2>Tu carrito</h2>
+                <button id="closeCart" class="close-btn">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items"></div> <!-- Productos del carrito -->
+
+            <div class="cart-footer">
+                <div class="totals">
+                    <p>Subtotal:</p>
+                    <strong id="cartSubtotal">$0.00</strong>
+                </div>
+
+                <button id="checkoutBtn" class="checkout-btn">Pagar</button>
+            </div>
+        </aside>
+
+        <footer class="site-footer">
+            Proyecto demo para clase — HTML + CSS + JS simples.
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+    <!--Script para el LOGIN-->
+    <script>
+        const btnEntrar = document.getElementById("btnEntrar");
+
+        btnEntrar.addEventListener("click", () => {
+            let nombre = document.getElementById("nombreLogin").value.trim();
+            let msg = document.getElementById("loginMsg");
+
+            if (nombre === "") {
+                msg.textContent = "Por favor ingresa tu nombre";
+                return;
+            }
+
+            // Guardamos el nombre por si quieres usarlo en la tienda
+            localStorage.setItem("usuario", nombre);
+
+            // Oculta login y muestra la tienda
+            document.getElementById("loginScreen").style.display = "none";
+            document.getElementById("tiendaContent").style.display = "block";
+        });
+    </script>
+
+</body>
+</html>

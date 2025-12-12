@@ -1,0 +1,254 @@
+[
+    {
+      "id": "e1",
+      "name": "Iphone 17",
+      "price": 30999,
+      "category": "electronica",
+      "img": "img/iphone17.jpg"
+    },
+    {
+      "id": "e2",
+      "name": "Laptop Gamer",
+      "price": 25999,
+      "category": "electronica",
+      "img": "img/laptop.jpg"
+    },
+    {
+      "id": "e3",
+      "name": "Auriculares Bluetooth",
+      "price": 1299,
+      "category": "electronica",
+      "img": "img/auriculares.jpg"
+    },
+    {
+      "id": "r1",
+      "name": "Blusa Manga Larga",
+      "price": 199,
+      "category": "ropa",
+      "img": "img/blusaml.jpg"
+    },
+    {
+      "id": "r2",
+      "name": "Pantalón Jeans",
+      "price": 499,
+      "category": "ropa",
+      "img": "img/jeans.jpg"
+    },
+    {
+      "id": "r3",
+      "name": "Chaqueta Deportiva",
+      "price": 899,
+      "category": "ropa",
+      "img": "img/chaqueta.jpg"
+    },
+    {
+      "id": "c1",
+      "name": "Labial Gloss-DIOR",
+      "price": 970,
+      "category": "cosmeticos",
+      "img": "img/labial-gd.jpg"
+    },
+    {
+      "id": "c2",
+      "name": "Crema Facial Hidratante",
+      "price": 450,
+      "category": "cosmeticos",
+      "img": "img/cremafh.jpg"
+    },
+    {
+      "id": "c3",
+      "name": "Perfume Unisex",
+      "price": 1200,
+      "category": "cosmeticos",
+      "img": "img/perfumeu.jpg"
+    },
+    {
+      "id": "h1",
+      "name": "Sofá Cama",
+      "price": 4992,
+      "category": "hogar",
+      "img": "img/sofacama.jpg"
+    },
+    {
+      "id": "h2",
+      "name": "Mesa de Comedor",
+      "price": 3299,
+      "category": "hogar",
+      "img": "img/mesa.jpg"
+    },
+    {
+      "id": "h3",
+      "name": "Lámpara LED",
+      "price": 299,
+      "category": "hogar",
+      "img": "img/lampara.jpg"
+    },
+    {
+      "id": "d1",
+      "name": "Balón de Fútbol",
+      "price": 349,
+      "category": "deportes",
+      "img": "img/balon.jpg"
+    },
+    {
+      "id": "d2",
+      "name": "Bicicleta de Montaña",
+      "price": 6599,
+      "category": "deportes",
+      "img": "img/bicicleta.jpg"
+    },
+    {
+      "id": "d3",
+      "name": "Guantes de Box",
+      "price": 599,
+      "category": "deportes",
+      "img": "img/guantes.jpg"
+    },
+    {
+      "id": "j1",
+      "name": "Muñeca Barbie",
+      "price": 499,
+      "category": "jugetes",
+      "img": "img/barbie.jpg"
+    },
+    {
+      "id": "j2",
+      "name": "Lego Star Wars",
+      "price": 1200,
+      "category": "jugetes",
+      "img": "img/lego.jpg"
+    },
+    {
+      "id": "j3",
+      "name": "Rompecabezas 3D",
+      "price": 1100,
+      "category": "jugetes",
+      "img": "img/rompecabezas.jpg"
+    },
+    {
+      "id": "e4",
+      "name": "Bocina Portátil Bluetooth",
+      "price": 899,
+      "category": "electronica",
+      "img": "img/bocina.jpg"
+    },
+    {
+      "id": "e5",
+      "name": "Power Bank 20,000mAh",
+      "price": 699,
+      "category": "electronica",
+      "img": "img/powerbank.jpg"
+    },
+    {
+      "id": "r4",
+      "name": "Short Deportivo",
+      "price": 249,
+      "category": "ropa",
+      "img": "img/short.jpg"
+    },
+    {
+      "id": "e6",
+      "name": "Smartwatch Fitness",
+      "price": 1599,
+      "category": "electronica",
+      "img": "img/smartwatch.jpg"
+    },
+    {
+      "id": "r5",
+      "name": "Sudadera Unisex",
+      "price": 599,
+      "category": "ropa",
+      "img": "img/sudadera.jpg"
+    },
+    {
+      "id": "r6",
+      "name": "Vestido Casual",
+      "price": 799,
+      "category": "ropa",
+      "img": "img/vestido.jpg"
+    },
+    {
+        "id": "e7",
+        "name": "Tablet 10 Pulgadas",
+        "price": 4999,
+        "category": "electronica",
+        "img": "img/tablet.jpg"
+      },
+      {
+        "id": "e8",
+        "name": "Teclado Mecánico RGB",
+        "price": 890,
+        "category": "electronica",
+        "img": "img/teclado.jpg"
+      },
+      {
+        "id": "r7",
+        "name": "Camisa Casual",
+        "price": 349,
+        "category": "ropa",
+        "img": "img/camisa.jpg"
+      },
+      {
+        "id": "r8",
+        "name": "Falda Plisada",
+        "price": 420,
+        "category": "ropa",
+        "img": "img/falda.jpg"
+      },
+      {
+        "id": "c4",
+        "name": "Base de Maquillaje DIOR Mate",
+        "price": 1300,
+        "category": "cosmeticos",
+        "img": "img/base.jpg"
+      },
+      {
+        "id": "c5",
+        "name": "Paleta de Sombras PT",
+        "price": 1200,
+        "category": "cosmeticos",
+        "img": "img/sombras.jpg"
+      },
+      {
+        "id": "h4",
+        "name": "Juego de Sábanas Queen",
+        "price": 899,
+        "category": "hogar",
+        "img": "img/sabanas.jpg"
+      },
+      {
+        "id": "h5",
+        "name": "Organizador de Zapatos",
+        "price": 310,
+        "category": "hogar",
+        "img": "img/organizador.jpg"
+      },
+      {
+        "id": "d4",
+        "name": "Mancuernas Ajustables",
+        "price": 1200,
+        "category": "deportes",
+        "img": "img/mancuernas.jpg"
+      },
+      {
+        "id": "d5",
+        "name": "Tapete de Yoga",
+        "price": 450,
+        "category": "deportes",
+        "img": "img/yoga.jpg"
+      },
+      {
+        "id": "j4",
+        "name": "Carro a Control Remoto",
+        "price": 799,
+        "category": "jugetes",
+        "img": "img/carrito.jpg"
+      },
+      {
+        "id": "j5",
+        "name": "Pelota Sensorial",
+        "price": 199,
+        "category": "jugetes",
+        "img": "img/pelota.jpg"
+      }
+    ]

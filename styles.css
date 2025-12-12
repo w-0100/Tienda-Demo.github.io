@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} /* Reset básico */
+
+img {
+    max-width: 100%;
+    display: block;
+} /* Ajuste general de imágenes */
+
+:root {
+    --bg: #0D0D0D;
+    --text: #EAEAEA;
+    --accent: #00C4CC;
+    --card: #161D23;
+    --shadow: 0 4px 12px rgba(0, 0, 0, .6);
+    --header: #0F141A;
+    --border: #1E2A33;
+} /* Variables de colores */
+
+html, body {
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    overflow-x: hidden;
+} /* Estilos generales del sitio */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1rem;
+} /* Contenedor principal */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+} /* Grid de productos */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    background: var(--header);
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    color: #ffffff;
+} /* Header fijo */
+
+.brand {
+    font-size: 1.3rem;
+    letter-spacing: .5px;
+} /* Título de la tienda */
+
+.top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+} /* Menú de categorías */
+
+.nav-btn {
+    padding: .4rem .9rem;
+    border-radius: .5rem;
+    background: var(--accent);
+    border: 1px solid #00838A;
+    color: black;
+    cursor: pointer;
+} /* Botones de categorías */
+
+.nav-btn:hover {
+    background: #00A9B0;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+} /* Buscador y carrito */
+
+#search {
+    padding: .5rem;
+    min-width: 150px;
+    border-radius: .5rem;
+    border: 1px solid var(--border);
+    background: #0F141A;
+    color: var(--text);
+} /* Input de búsqueda */
+
+.cart-button {
+    padding: .5rem .9rem;
+    border-radius: .5rem;
+    background: var(--accent);
+    border: 1px solid #00838A;
+    cursor: pointer;
+    color: black;
+} /* Botón del carrito */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    min-height: 350px;
+} /* Tarjeta de producto */
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #0F141A;
+    padding: .5rem;
+} /* Imagen del producto */
+
+.card-body {
+    padding: 1rem;
+    display: grid;
+    gap: .4rem;
+} /* Contenido de la tarjeta */
+
+.price {
+    font-weight: bold;
+} /* Precio */
+
+.add-btn {
+    padding: .5rem .75rem;
+    border: none;
+    border-radius: .6rem;
+    background: var(--accent);
+    cursor: pointer;
+    font-weight: 600;
+    color: black;
+} /* Botón agregar */
+
+.cart-panel {
+    position: fixed;
+    right: -400px;
+    top: 0;
+    width: 350px;
+    height: 100%;
+    background: #0F141A;
+    box-shadow: -4px 0 12px rgba(0,0,0,.6);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: right .3s ease;
+    border-left: 1px solid var(--border);
+    color: var(--text);
+} /* Panel del carrito */
+
+.cart-panel.open {
+    right: 0;
+} /* Carrito visible */
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    display: grid;
+    gap: 1rem;
+} /* Lista del carrito */
+
+.cart-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+} /* Parte inferior del carrito */
+
+.checkout-btn {
+    width: 100%;
+    padding: .7rem;
+    background: var(--accent);
+    border: none;
+    border-radius: .6rem;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+} /* Botón pagar */
+
+.site-footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    opacity: .7;
+    color: var(--text);
+} /* Footer */
+
+.qty-control {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+} /* Contenedor de controles de cantidad */
+
+.qty-btn {
+    padding: .4rem .8rem;
+    background: var(--accent);
+    border: 1px solid #00838A;
+    border-radius: .5rem;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+} /* Botones + y - */
+
+.qty-display {
+    min-width: 28px;
+    text-align: center;
+    font-weight: bold;
+} /* Número de cantidad */
+
+.remove-btn {
+    margin-top: .5rem;
+    padding: .5rem .9rem;
+    background: var(--accent);
+    border: 1px solid #00838A;
+    border-radius: .5rem;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+    display: inline-block;
+} /* Botón Quitar */
+/*LOGIN*/
+.login-screen {
+    height: 100vh; /* pantalla completa */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: var(--bg); /*fondo negro */
+}
+
+.login-screen h2 {
+    font-size: 2.8rem;
+    color: var(--text);
+    margin-bottom: 10px;
+}
+.login-screen input {  /* Caja para escribir el nombre */
+    width: 320px;
+    padding: 14px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.login-screen button {   /* Botón de entrar */
+    padding: 12px 25px;
+    font-size: 1.3rem;
+    background: var(--accent); /* tu color verde agua */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.login-screen button:hover {
+    opacity: 0.8;
+}
+
+#loginMsg {
+    color: var(--accent);
+    font-size: 1rem;
+}
